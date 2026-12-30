@@ -1,0 +1,15 @@
+# 개인키와 비밀 파일은 올리지 않는다 (공개키 security/update-public-key.xml 만 올린다)
+*.pem
+*.key
+*.pfx
+*.p12
+*.dpapi
+*private*
+secrets/
+
+# 받아 둔 원본 팩과 임시 파일
+.cache/
+__pycache__/
+*.tmp
+*.part
+.DS_Store

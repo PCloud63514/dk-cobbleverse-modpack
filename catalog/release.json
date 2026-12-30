@@ -1,0 +1,108 @@
+{
+  "PackVersion": "1.8.1",
+  "MinecraftVersion": "1.21.1",
+  "FabricVersion": "fabric-loader-0.19.5-1.21.1",
+  "ProfileId": "dk-cobbleverse",
+  "ProfileName": "DK · COBBLEVERSE",
+  "PackUrl": "https://cdn.modrinth.com/data/Jkb29YJU/versions/3H4vNHWe/COBBLEVERSE%201.8.1.mrpack",
+  "PackSha512": "0f0a5083ed9161aa04be6efb329b8e375c6315ecc17b8197bb922eeff28caaf1638b4cae7066a7aa4904612b98b2b2bb372a7164b41f7dc97ba7616ef4b1e295",
+  "PackSize": 232100015,
+  "JavaUrl": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_x64_windows_hotspot_21.0.13_9.zip",
+  "JavaSha256": "2332c0b4cff6bed722da3567c91d5e47568bcba863fa4945d0a8d6fc76158628",
+  "JavaSize": 49106397,
+  "JavaVersion": "21.0.13+9-LTS",
+  "DefaultServer": "devgraft.asuscomm.com:25565",
+  "AdditionalMods": [
+    {
+      "Path": "mods/cobblemon_battle_tower-fabric-1.11.24.jar",
+      "Url": "https://cdn.modrinth.com/data/v19DG9nW/versions/v7Oyk8Ag/cobblemon_battle_tower-fabric-1.11.24.jar",
+      "Source": "Modrinth cobblemon-battle-tower 1.11.24 (v7Oyk8Ag)",
+      "Size": 52073009,
+      "Sha256": "e3ec368ad9f13def60f77407e9a88fc40576cc3ae36fa75795ed861220599c24"
+    },
+    {
+      "Path": "mods/wild_battle_api-fabric-1.1.2.jar",
+      "Url": "https://cdn.modrinth.com/data/v7VZE8kh/versions/GoEGm1Ea/wild_battle_api-fabric-1.1.2.jar",
+      "Source": "Modrinth wild-battle-api 1.1.2 (GoEGm1Ea)",
+      "Size": 253029,
+      "Sha256": "c25fee08e90ed8d28d2a0051f892bae28e1d6d8522c523131bd7dcbef9bcd0a8"
+    },
+    {
+      "Path": "mods/bettercampfirepot-fabric-1.21.1-1.8.1.jar",
+      "Url": "https://cdn.modrinth.com/data/iTqv0DeF/versions/Eb5Ngs0P/bettercampfirepot-fabric-1.21.1-1.8.1.jar",
+      "Source": "Modrinth cobblemon-better-campfire-pot 1.8.1 (Eb5Ngs0P)",
+      "Size": 497563,
+      "Sha256": "3285ee057242b9965b090290725984f4ef19806e7f75692645a4bad1f31bc706"
+    },
+    {
+      "Path": "mods/CobblemonTrialsEdition-fabric-3.0.1.jar",
+      "Url": "https://cdn.modrinth.com/data/oH4pigcS/versions/o7YyYSqI/CobblemonTrialsEdition-fabric-3.0.1.jar",
+      "Source": "Modrinth cobblemon-trials-edition 3.0.1 (o7YyYSqI)",
+      "Size": 528867,
+      "Sha256": "67615704ec847d09434252e65daadecba59f98312af7ecc78d6cadaa10dc0b5e"
+    },
+    {
+      "Path": "mods/cobblemon-paleontologist-0.7.3-Beta.jar",
+      "Url": "https://cdn.modrinth.com/data/tbBs6vYE/versions/PqpzuIVb/cobblemon-paleontologist-0.7.3-Beta.jar",
+      "Source": "Modrinth cobblemon-paleontology 1.8.4+0.7.3-Beta (PqpzuIVb)",
+      "Size": 244287,
+      "Sha256": "e3ce43143364f491bdb273461e61f6c50f9edf81f115459c0ad8557d987a40ba"
+    },
+    {
+      "Path": "mods/rustlingspots-fabric-6.1.2.jar",
+      "Url": "https://cdn.modrinth.com/data/JqMS1LKC/versions/fWhjuWwl/rustlingspots-fabric-6.1.2.jar",
+      "Source": "Modrinth cobblemon-rustling-spots 6.1.2+1.21.1-fabric (fWhjuWwl)",
+      "Size": 875673,
+      "Sha256": "f0b07f93f5b81fadfc51af3eb035b19fea1300be8ce5a60e1bcb3bedc4751dd2"
+    },
+    {
+      "Path": "mods/fireworkcapsules-fabric-2.2.0+1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/zBOfzARU/versions/nuXJpPUr/fireworkcapsules-fabric-2.2.0%2B1.21.1.jar",
+      "Source": "Modrinth cobblemon-firework-capsules 2.2.0+1.21.1 (nuXJpPUr)",
+      "Size": 345501,
+      "Sha256": "28a2dca904f85b5a38b3775c96a972803f4de05abc0c2ee63622838f83cc7af7"
+    },
+    {
+      "Path": "mods/CobblemonMoveDex-1.2.jar",
+      "Url": "https://cdn.modrinth.com/data/tWd2nw8o/versions/P6scgczb/CobblemonMoveDex-1.2.jar",
+      "Source": "Modrinth cobblemonmovedex 1.2 (P6scgczb)",
+      "Size": 51113,
+      "Sha256": "15bfe223d33b80627a2d6daad60ba1d6e847dd15c0d6df6324889f753976bea9"
+    },
+    {
+      "Path": "mods/cobblemon-expeditions-fabric-1.9.0.jar",
+      "Url": "https://cdn.modrinth.com/data/HtRy1shF/versions/69GSqVvY/cobblemon-expeditions-fabric-1.9.0.jar",
+      "Source": "Modrinth cobblemon_expeditions 1.9.0 (69GSqVvY)",
+      "Size": 1132662,
+      "Sha256": "d5e443ce79167d537f94e0a246df32c03a3371436d3a4e2ba9cd617d909efbf4"
+    },
+    {
+      "Path": "mods/lost_lore-fabric-3.2.0.jar",
+      "Url": "https://cdn.modrinth.com/data/49cNEVjn/versions/BIJlE96k/lost_lore-fabric-3.2.0.jar",
+      "Source": "Modrinth poketwo 3.2.0 (BIJlE96k)",
+      "Size": 5199588,
+      "Sha256": "136f38dd0533954c3491a8879357c008db9149bf7a5466539023721243030736"
+    },
+    {
+      "Path": "mods/champs moves & abilities 1.61.jar",
+      "Url": "https://cdn.modrinth.com/data/d05X9rBP/versions/SkvwdwMv/champs%20moves%20%26%20abilities%201.61.jar",
+      "Source": "Modrinth cobblemon-updated-champions-abilitiesmoves 1.61 (SkvwdwMv)",
+      "Size": 1645698,
+      "Sha256": "4c982ddf3422e50f84908d85683a39bf63883dd96af5789834bb4c9acf38c127"
+    },
+    {
+      "Path": "mods/cobblemon-highlight-fabric-1.1.0.jar",
+      "Url": "https://cdn.modrinth.com/data/e6TGyomk/versions/fKZS05he/cobblemon-highlight-fabric-1.1.0.jar",
+      "Source": "Modrinth cobblemon-highlight 1.1.0 (fKZS05he)",
+      "Size": 95905,
+      "Sha256": "2e1381ba0db2bf02ae27b3a0b5da6ad03ebb564584029acb6606b7037e7da82b"
+    },
+    {
+      "Path": "mods/cobbledex-rei-emi-jei-fabric-2.34.0.jar",
+      "Url": "https://cdn.modrinth.com/data/qekxLrOP/versions/vELzm6c6/cobbledex-rei-emi-jei-fabric-2.34.0.jar",
+      "Source": "Modrinth cobbledex-rei-emi-jei 2.34.0+fabric (vELzm6c6)",
+      "Size": 9237174,
+      "Sha256": "747272e96e057701e0e7b4b5630639ec08a1a3fce641d1ed99a71a6866bcf0c5"
+    }
+  ]
+}
