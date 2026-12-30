@@ -103,6 +103,13 @@
       "Source": "Modrinth cobbledex-rei-emi-jei 2.34.0+fabric (vELzm6c6)",
       "Size": 9237174,
       "Sha256": "747272e96e057701e0e7b4b5630639ec08a1a3fce641d1ed99a71a6866bcf0c5"
+    },
+    {
+      "Path": "mods/cobbleworkers-fabric-2.0.7+1.8.3.jar",
+      "Url": "https://cdn.modrinth.com/data/i3XVG2gn/versions/QKvjId4J/cobbleworkers-fabric-2.0.7%2B1.8.3.jar",
+      "Source": "Modrinth cobbleworkers 2.0.7+1.8.3 (QKvjId4J)",
+      "Size": 300895,
+      "Sha256": "2b7b66f86e1c24bc56a3268c7050e65d63c9b642520aa5ee6b8a306932b26f80"
     }
   ]
 }
