@@ -15,9 +15,11 @@ import argparse, base64, datetime, hashlib, io, json, os, re, shutil, subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PACK_ID = 'dk-cobbleverse'
-MINIMUM_LAUNCHER = '0.3.0'
+MINIMUM_LAUNCHER = '0.3.2'
 MINECRAFT = '1.21.1'
 FABRIC = 'fabric-loader-0.19.5-1.21.1'
+FONT_TEMPLATE = os.path.join(ROOT, 'catalog', 'font-template.zip')
+MODERN_TEMPLATE = os.path.join(ROOT, 'catalog', 'modern-text.zip')
 URL_BASE = 'https://raw.githubusercontent.com/PCloud63514/dk-cobbleverse-modpack/main'
 RESERVED = {'CON', 'PRN', 'AUX', 'NUL'} | {'COM%d' % i for i in range(1, 10)} | {'LPT%d' % i for i in range(1, 10)}
 USER_DATA = {'saves', 'screenshots', 'logs', 'crash-reports', 'backups', 'journeymap', 'schematics', 'hotbar.nbt',
@@ -113,16 +115,31 @@ def main():
     for key in ('PackSize', 'JavaSize'):
         if not isinstance(release.get(key), int) or release[key] <= 0:
             fail(key + ' 는 양의 정수여야 합니다.')
-    for key in ('Korean', 'HannaFont', 'ModernText'):
-        if release.get(key) is not None:
-            fail(key + ' 는 이 팩에서 쓰지 않습니다.')
+    korean, hanna, modern = release.get('Korean'), release.get('HannaFont'), release.get('ModernText')
+    if korean is not None:
+        for k in ('Resource', 'Overrides'):
+            if not str(korean.get(k + 'Url', '')).startswith('https://moru.gg/') or not is_hex(korean.get(k + 'Sha256'), 64) or not isinstance(korean.get(k + 'Size'), int) or korean[k + 'Size'] <= 0:
+                fail('Korean.%s: Url(https://moru.gg/), Sha256, Size 가 필요합니다.' % k)
+    if hanna is not None:
+        if not str(hanna.get('ArchiveUrl', '')).startswith('https://woowahan-cdn.woowahan.com/') or not is_hex(hanna.get('ArchiveSha256'), 64) or not is_hex(hanna.get('FontSha256'), 64) \
+                or not isinstance(hanna.get('ArchiveSize'), int) or not isinstance(hanna.get('FontSize'), int) or hanna['ArchiveSize'] <= 0 or hanna['FontSize'] <= 0 or not hanna.get('ArchiveEntry'):
+            fail('HannaFont: ArchiveUrl(woowahan), ArchiveSha256, ArchiveSize, ArchiveEntry, FontSha256, FontSize 가 필요합니다.')
+        if hanna.get('ResourcePackId') or hanna.get('FontPath'):
+            fail('HannaFont.ResourcePackId/FontPath 는 기본값만 씁니다.')
+        if not os.path.isfile(FONT_TEMPLATE):
+            fail('HannaFont 가 있는데 catalog/font-template.zip 이 없습니다.')
+    if modern is not None:
+        if not isinstance(modern.get('Mod'), dict):
+            fail('ModernText.Mod 가 필요합니다.')
+        if not os.path.isfile(MODERN_TEMPLATE):
+            fail('ModernText 가 있는데 catalog/modern-text.zip 이 없습니다.')
     for name in ('ResourcePacks', 'DisabledResourcePacks'):
         for pid in release.get(name) or []:
             if not isinstance(pid, str) or '..' in pid or not re.fullmatch(r'[A-Za-z0-9._ \-]+(/[A-Za-z0-9._ \-]+)?', pid):
                 fail('%s 의 ID %r 가 올바르지 않습니다.' % (name, pid))
 
     retired = []
-    for r in release.get('RetiredFiles') or []:
+    for r in list(release.get('RetiredFiles') or []) + list((modern or {}).get('DisabledMods') or []):
         safe_path(r, 'RetiredFiles', MANAGED_ROOTS)
         retired.append(r)
     additional = []
@@ -133,6 +150,12 @@ def main():
             if not str(item.get('Url', '')).startswith('https://') or not isinstance(item.get('Size'), int) or item['Size'] <= 0 or not is_hex(item.get('Sha256'), 64):
                 fail(what + ': Url(https), Size, Sha256 이 필요합니다.')
             additional.append(item)
+    if modern is not None:
+        item = modern['Mod']
+        additional_path(item.get('Path'), 'ModernText.Mod')
+        if not str(item.get('Path', '')).startswith('mods/') or not str(item.get('Url', '')).startswith('https://') or not isinstance(item.get('Size'), int) or item['Size'] <= 0 or not is_hex(item.get('Sha256'), 64):
+            fail('ModernText.Mod: Path(mods/), Url(https), Size, Sha256 이 필요합니다.')
+        additional.append(item)
 
     game = {e['Path']: e for e in base['GameFiles']}
     removed = 0
@@ -150,6 +173,32 @@ def main():
 
     for a in additional:
         put({'Kind': 'mod' if a['Path'].startswith('mods/') else 'binary', 'Path': a['Path'], 'Hash': a['Sha256'].lower(), 'Algorithm': 'SHA256', 'Size': a['Size']})
+    extra_resources = []
+    if korean is not None:
+        put({'Kind': 'binary', 'Path': 'resourcepacks/COBBLEVERSE-ko.zip', 'Hash': korean['ResourceSha256'].lower(), 'Algorithm': 'SHA256', 'Size': korean['ResourceSize']})
+    if hanna is not None:
+        data = open(FONT_TEMPLATE, 'rb').read()
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            for info in z.infolist():
+                if info.is_dir():
+                    continue
+                safe_path(info.filename, 'font-template ' + info.filename)
+                if info.filename.lower().endswith('.ttf'):
+                    fail('font-template.zip 에는 실제 TTF 를 넣지 않습니다.')
+                body = z.read(info.filename)
+                put({'Kind': 'binary', 'Path': 'resourcepacks/DK2611-HannaAir/' + info.filename, 'Hash': hashlib.sha256(body).hexdigest(), 'Algorithm': 'SHA256', 'Size': len(body)})
+        put({'Kind': 'binary', 'Path': 'resourcepacks/DK2611-HannaAir/assets/dk2611/font/bmhannaair.ttf', 'Hash': hanna['FontSha256'].lower(), 'Algorithm': 'SHA256', 'Size': hanna['FontSize']})
+        extra_resources.append(('font-template.zip', data))
+    if modern is not None:
+        data = open(MODERN_TEMPLATE, 'rb').read()
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            for info in z.infolist():
+                if info.is_dir():
+                    continue
+                safe_path(info.filename, 'modern-text ' + info.filename, ('config',))
+                body = z.read(info.filename)
+                put({'Kind': 'presence', 'Path': info.filename, 'Hash': hashlib.sha256(body).hexdigest(), 'Algorithm': 'SHA256', 'Size': len(body)})
+        extra_resources.append(('modern-text.zip', data))
     for i, p in enumerate(patches):
         path, mode, content = p.get('Path'), p.get('Mode'), p.get('Content')
         what = 'Patch[%d] %r' % (i, path)
@@ -171,7 +220,7 @@ def main():
 
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, 'w', zipfile.ZIP_DEFLATED) as z:
-        for name, data in (('release.json', release_bytes), ('integrity-manifest.json', manifest_bytes), ('client-patches.json', patches_bytes)):
+        for name, data in (('release.json', release_bytes), ('integrity-manifest.json', manifest_bytes), ('client-patches.json', patches_bytes)) + tuple(extra_resources):
             info = zipfile.ZipInfo(name, (2000, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.create_system = 0

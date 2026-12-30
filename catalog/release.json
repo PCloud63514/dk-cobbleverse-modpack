@@ -111,5 +111,31 @@
       "Size": 300895,
       "Sha256": "2b7b66f86e1c24bc56a3268c7050e65d63c9b642520aa5ee6b8a306932b26f80"
     }
-  ]
+  ],
+  "Korean": {
+    "ResourceUrl": "https://moru.gg/api/packs/e1d6975c-d251-4b22-b294-e3f4028eb8ec/download?kind=resource_pack&variant=plain",
+    "ResourceSha256": "bca96330b23b2cfb6d5e0774564f102f00fd2ae59c4a13e7c975516c4232b1d9",
+    "ResourceSize": 488638,
+    "OverridesUrl": "https://moru.gg/api/packs/e1d6975c-d251-4b22-b294-e3f4028eb8ec/download?kind=overrides&variant=plain",
+    "OverridesSha256": "298fea09b74d6f7345ea30c00787213baff83023661e6b121274ed1f450259c6",
+    "OverridesSize": 2659651
+  },
+  "HannaFont": {
+    "ArchiveUrl": "https://woowahan-cdn.woowahan.com/static/fonts/BM-fonts-package.zip?1d632d9d",
+    "ArchiveSha256": "a8ae47bfe59f47aea89b37c2e8cb956314b0dd0f0abd4fece529783672e82572",
+    "ArchiveSize": 27343014,
+    "ArchiveEntry": "ttf/BMHANNAAir_ttf.ttf",
+    "FontSha256": "6f60f7d9615c22927acbc0073650cbeff776f2c6b0ca31c79529e074c9cebeba",
+    "FontSize": 777340
+  },
+  "ModernText": {
+    "Mod": {
+      "Path": "mods/ModernUI-Fabric-1.21.1-3.13.0.1-universal.jar",
+      "Url": "https://cdn.modrinth.com/data/3sjzyvGR/versions/ZNr1nosu/ModernUI-Fabric-1.21.1-3.13.0.1-universal.jar",
+      "Source": "Modrinth modern-ui 3.13.0.1 (ZNr1nosu)",
+      "Size": 25181222,
+      "Sha256": "2fa279ca4e1e71914e11a2a588a6677ccac6d0486fc9fb30adedf4463d18785a"
+    },
+    "DisabledMods": []
+  }
 }
