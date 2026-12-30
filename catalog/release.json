@@ -110,6 +110,13 @@
       "Source": "Modrinth cobbleworkers 2.0.7+1.8.3 (QKvjId4J)",
       "Size": 300895,
       "Sha256": "2b7b66f86e1c24bc56a3268c7050e65d63c9b642520aa5ee6b8a306932b26f80"
+    },
+    {
+      "Path": "mods/lootr-fabric-1.21.1-1.11.38.128.jar",
+      "Url": "https://cdn.modrinth.com/data/EltpO5cN/versions/YEKG3CzF/lootr-fabric-1.21.1-1.11.38.128.jar",
+      "Source": "Modrinth lootr 1.21.1-1.11.38.128 (YEKG3CzF)",
+      "Size": 1211975,
+      "Sha256": "4c9461f7e8b6cd01ad9c5795b4276b4c9a2feb2d4c97f22d3d4ef94ba95071cb"
     }
   ],
   "Korean": {
