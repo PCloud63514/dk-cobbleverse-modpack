@@ -273,20 +273,6 @@
       "Sha256": "1d699f5d3c6728e9b4c28ab8ea18ae02839151b9fe32b5c8c2a558a892c9186a"
     },
     {
-      "Path": "mods/colorwheel-fabric-1.3.3+mc1.21.1.jar",
-      "Url": "https://cdn.modrinth.com/data/BzHgFoGz/versions/UtUWieBI/colorwheel-fabric-1.3.3%2Bmc1.21.1.jar",
-      "Source": "Modrinth colorwheel 1.3.3+mc1.21.1 (UtUWieBI)",
-      "Size": 511821,
-      "Sha256": "21bb3b10a5b902940d04a6ca99fa49aeec21fa493189e16963291f0a53da05f6"
-    },
-    {
-      "Path": "mods/colorwheel_patcher-fabric-1.0.5+mc1.21.1.jar",
-      "Url": "https://cdn.modrinth.com/data/KPsw5jDu/versions/Wntw0tp4/colorwheel_patcher-fabric-1.0.5%2Bmc1.21.1.jar",
-      "Source": "Modrinth colorwheel-patcher 1.0.5+mc1.21.1 (Wntw0tp4)",
-      "Size": 210719,
-      "Sha256": "90b2ae7943822d6ac6238d095070e315182fbc4e8ee48935b43c8b146c1c153d"
-    },
-    {
       "Path": "mods/connectiblechains-2.5.7+1.21.1.jar",
       "Url": "https://cdn.modrinth.com/data/ykSfIgTw/versions/bix8ndct/connectiblechains-2.5.7%2B1.21.1.jar",
       "Source": "Modrinth connectiblechains 2.5.7+1.21.1 (bix8ndct)",
@@ -1152,6 +1138,8 @@
     "file/DK-ko-extra.zip"
   ],
   "RetiredFiles": [
+    "mods/colorwheel-fabric-1.3.3+mc1.21.1.jar",
+    "mods/colorwheel_patcher-fabric-1.0.5+mc1.21.1.jar",
     "mods/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar"
   ]
 }
