@@ -385,11 +385,11 @@
       "Sha256": "89e914e55e5505bf523697228a7c6b776a88e64eedc6fe327d2d8e43855347d4"
     },
     {
-      "Path": "mods/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar",
-      "Url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/IzxVm7Sl/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar",
-      "Source": "Modrinth drippy-loading-screen 3.2.1-1.21.1-fabric (IzxVm7Sl)",
-      "Size": 402636,
-      "Sha256": "29f6c59aff83529bd0b598cca8e60aa00a7182b3484c6f1fb789a1b1e47a03b7"
+      "Path": "mods/drippyloadingscreen_fabric_3.1.5_MC_1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/7zThwKvH/drippyloadingscreen_fabric_3.1.5_MC_1.21.1.jar",
+      "Source": "Modrinth drippy-loading-screen 3.1.5 (7zThwKvH) - 팩의 FancyMenu 3.10.0 에 맞는 판",
+      "Size": 276120,
+      "Sha256": "a518177522fe894076fa7d598f7bcaf4571e27577e248fd5acf5ceeab7095354"
     },
     {
       "Path": "mods/EasyMagic-v21.1.4-1.21.1-Fabric.jar",
@@ -1150,5 +1150,8 @@
   ],
   "ResourcePacks": [
     "file/DK-ko-extra.zip"
+  ],
+  "RetiredFiles": [
+    "mods/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar"
   ]
 }
