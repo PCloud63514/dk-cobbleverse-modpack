@@ -117,6 +117,1000 @@
       "Source": "Modrinth lootr 1.21.1-1.11.38.128 (YEKG3CzF)",
       "Size": 1211975,
       "Sha256": "4c9461f7e8b6cd01ad9c5795b4276b4c9a2feb2d4c97f22d3d4ef94ba95071cb"
+    },
+    {
+      "Path": "mods/skinlayers3d-fabric-1.12.0-mc1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/F3qZNvUC/skinlayers3d-fabric-1.12.0-mc1.21.1.jar",
+      "Source": "Modrinth 3dskinlayers 1.12.0 (F3qZNvUC)",
+      "Size": 1915293,
+      "Sha256": "c5103d5542ee1d3d5e72c2bee07b989069c8cf6efb2ce17a476f07035d5bb9a5"
+    },
+    {
+      "Path": "mods/accelerated-decay-fabric-21.1.1.jar",
+      "Url": "https://cdn.modrinth.com/data/laX5CckD/versions/O1myL08J/accelerated-decay-fabric-21.1.1.jar",
+      "Source": "Modrinth accelerated-decay 21.1.1 (O1myL08J)",
+      "Size": 8445,
+      "Sha256": "ca747af0cf6b79fa6ad50371d1032f5ec4e3a6ab894604414112e5207ed08527"
+    },
+    {
+      "Path": "mods/almanac-fabric-1.21.1-1.26.11.1.jar",
+      "Url": "https://cdn.modrinth.com/data/Gi02250Z/versions/ta4FXNC7/almanac-fabric-1.21.1-1.26.11.1.jar",
+      "Source": "Modrinth almanac 1.26.11.1 (ta4FXNC7)",
+      "Size": 443955,
+      "Sha256": "72a6b1a6781b87c93905f999ebef929e96d1d25e64979fd4f34cbb8b3220ce4d"
+    },
+    {
+      "Path": "mods/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/fM515JnW/versions/TU7GvIBB/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
+      "Source": "Modrinth ambientsounds 6.4.1 (TU7GvIBB)",
+      "Size": 85242600,
+      "Sha256": "d8d95f08e52f32b935d2574cc328b1d5f3480a188c230709502221b594b544f5"
+    },
+    {
+      "Path": "mods/ArmorStatues-v21.1.0-1.21.1-Fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/bbGCtEvb/versions/X9wdRi3p/ArmorStatues-v21.1.0-1.21.1-Fabric.jar",
+      "Source": "Modrinth armor-statues v21.1.0-1.21.1-Fabric (X9wdRi3p)",
+      "Size": 258760,
+      "Sha256": "9fe18588591728849fcf0c30db470c9213ae1e9c2c0e112efc1dc406bcbf5ab7"
+    },
+    {
+      "Path": "mods/bebpm-fabric-1.0.0-1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/Iy9ysWVc/versions/IzVkwgdR/bebpm-fabric-1.0.0-1.21.1.jar",
+      "Source": "Modrinth bebpm 1.0.0 (IzVkwgdR)",
+      "Size": 31194,
+      "Sha256": "95f18d53d790c82c7cc6f13c48ecb2b2ed8e25e4c885aea32dcbe1a7e0de696a"
+    },
+    {
+      "Path": "mods/better_climbing-fabric-3.jar",
+      "Url": "https://cdn.modrinth.com/data/ZucWZEBV/versions/6nQWk1fq/better_climbing-fabric-3.jar",
+      "Source": "Modrinth better-climbing 3-fabric (6nQWk1fq)",
+      "Size": 12179,
+      "Sha256": "5a5edf3769d375bb04782cd42364bf86beff74fc253676bdb86065420cf27379"
+    },
+    {
+      "Path": "mods/bettermounthud-1.2.4.jar",
+      "Url": "https://cdn.modrinth.com/data/kqJFAPU9/versions/yyJushgo/bettermounthud-1.2.4.jar",
+      "Source": "Modrinth better-mount-hud 1.2.4 (yyJushgo)",
+      "Size": 21013,
+      "Sha256": "5b410574728e30edc4732d3a4d4cfa7dfce954424a866459565acc6056d57547"
+    },
+    {
+      "Path": "mods/BetterThanMending-2.2.0.jar",
+      "Url": "https://cdn.modrinth.com/data/Lvv4SHrK/versions/xv5fSPWX/BetterThanMending-2.2.0.jar",
+      "Source": "Modrinth better-than-mending 2.2.0 (xv5fSPWX)",
+      "Size": 34787,
+      "Sha256": "dbbefac7ca5b4302538dda827f365a741dc7a15372b64f02a07abda47a2c111b"
+    },
+    {
+      "Path": "mods/sit-1.21-28.jar",
+      "Url": "https://cdn.modrinth.com/data/VKXzIykF/versions/uQnamhq3/sit-1.21-28.jar",
+      "Source": "Modrinth bl4cks-sit r28 (uQnamhq3)",
+      "Size": 64552,
+      "Sha256": "984ec2f1eb986a2178d3891897897222108f1c1253e32358b90f30cfcdb64289"
+    },
+    {
+      "Path": "mods/BlockRunner-v21.1.2-1.21.1-Fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/1VSGxqkt/versions/Ia1jctvb/BlockRunner-v21.1.2-1.21.1-Fabric.jar",
+      "Source": "Modrinth block-runner v21.1.2-1.21.1-Fabric (Ia1jctvb)",
+      "Size": 176337,
+      "Sha256": "492a16c0bd32b12c5b8486dff45c74a1a6300dbe70dd390fa86b9bcce8c2dab5"
+    },
+    {
+      "Path": "mods/boatiview-fabric-0.0.6-1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/BdKIyOLe/versions/2fKkBn4m/boatiview-fabric-0.0.6-1.21.1.jar",
+      "Source": "Modrinth boat-item-view 1.21-1.21.1-0.0.6-fabric (2fKkBn4m)",
+      "Size": 1057860,
+      "Sha256": "0aa803cc2c2a5162c4b3e0192028f91db5666471e87bca15af7d7d4f36588a3d"
+    },
+    {
+      "Path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
+      "Url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/kpkjWpa5/bookshelf-fabric-1.21.1-21.1.81.jar",
+      "Source": "Modrinth bookshelf-lib 21.1.81 (kpkjWpa5)",
+      "Size": 330355,
+      "Sha256": "df2dd3a3e75f2dbf56baf9bdb6cc0007f9c0efb0f2b2067f047ddf98ea1b49d8"
+    },
+    {
+      "Path": "mods/BridgingMod-2.6.2+1.21.1.fabric-release.jar",
+      "Url": "https://cdn.modrinth.com/data/lO3s8hjs/versions/gzES5dh5/BridgingMod-2.6.2%2B1.21.1.fabric-release.jar",
+      "Source": "Modrinth bridging-mod 2.6.2+1.21.1.fabric (gzES5dh5)",
+      "Size": 5923344,
+      "Sha256": "e18746e17027cb87a8b592726c64dee4c1379456e67dce01e300d9982fdde36b"
+    },
+    {
+      "Path": "mods/Camerapture-1.10.12+mc1.21.1-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/9dzLWnmZ/versions/RYOi2mzR/Camerapture-1.10.12%2Bmc1.21.1-fabric.jar",
+      "Source": "Modrinth camerapture 1.10.12+mc1.21.1-fabric (RYOi2mzR)",
+      "Size": 1978478,
+      "Sha256": "54e87ca8d809ed7bdecad5c476233f606b666fb7dc83b1a678071c41cff7ceda"
+    },
+    {
+      "Path": "mods/celesteconfig-fabric-1.21.1-1.1.2.jar",
+      "Url": "https://cdn.modrinth.com/data/C5tEOKu9/versions/kJi1LSP2/celesteconfig-fabric-1.21.1-1.1.2.jar",
+      "Source": "Modrinth celestial-config 1.1.2 (kJi1LSP2)",
+      "Size": 21554,
+      "Sha256": "89930ae9a480aaba27c4e7e62fcce891119ec26911f43d82abaca6221ef4303d"
+    },
+    {
+      "Path": "mods/chat_heads-0.15.9-fabric-1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/efOFlch5/chat_heads-0.15.9-fabric-1.21.jar",
+      "Source": "Modrinth chat-heads 0.15.9 (efOFlch5)",
+      "Size": 86984,
+      "Sha256": "1512b339b23c6e9d50352b8482620f6cb392163f237a8886e79a92996d9594de"
+    },
+    {
+      "Path": "mods/Chunky-Fabric-1.4.23.jar",
+      "Url": "https://cdn.modrinth.com/data/fALzjamp/versions/RVFHfo1D/Chunky-Fabric-1.4.23.jar",
+      "Source": "Modrinth chunky 1.4.23 (RVFHfo1D)",
+      "Size": 342979,
+      "Sha256": "3412b170247dde7351e0945d857e713bedf6fae05ab300aa74d06ffbde0ca07e"
+    },
+    {
+      "Path": "mods/cicada-lib-0.14.3+1.21-1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/IwCkru1D/versions/ulZDYpW0/cicada-lib-0.14.3%2B1.21-1.21.1.jar",
+      "Source": "Modrinth cicada 0.14.3+1.21-1.21.1 (ulZDYpW0)",
+      "Size": 381715,
+      "Sha256": "8fe9f00c3af0703266ee843e9a8e6dc23972ed4c2bfc5a0f5cb1fef6ab4bd280"
+    },
+    {
+      "Path": "mods/citresewn-1.2.2+1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/otVJckYQ/versions/JUnP9V1A/citresewn-1.2.2%2B1.21.jar",
+      "Source": "Modrinth cit-resewn 1.2.2+1.21 (JUnP9V1A)",
+      "Size": 396723,
+      "Sha256": "27f960a57597539cb8dfdd7a926268a123177322b14bea113415a56825c01776"
+    },
+    {
+      "Path": "mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
+      "Url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/3ene3W1l/Clumps-fabric-1.21.1-19.0.0.1.jar",
+      "Source": "Modrinth clumps 19.0.0.1 (3ene3W1l)",
+      "Size": 20723,
+      "Sha256": "49e406cb2872e24a2d2dbe461b93f0c8fbee1748d14c2a941e54f785e3a1e1a7"
+    },
+    {
+      "Path": "mods/collective-1.21.1-9.13.jar",
+      "Url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJCXJcx2/collective-1.21.1-9.13.jar",
+      "Source": "Modrinth collective 1.21.1-9.13-fabric+forge+neo (dJCXJcx2)",
+      "Size": 1844368,
+      "Sha256": "1d699f5d3c6728e9b4c28ab8ea18ae02839151b9fe32b5c8c2a558a892c9186a"
+    },
+    {
+      "Path": "mods/colorwheel-fabric-1.3.3+mc1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/BzHgFoGz/versions/UtUWieBI/colorwheel-fabric-1.3.3%2Bmc1.21.1.jar",
+      "Source": "Modrinth colorwheel 1.3.3+mc1.21.1 (UtUWieBI)",
+      "Size": 511821,
+      "Sha256": "21bb3b10a5b902940d04a6ca99fa49aeec21fa493189e16963291f0a53da05f6"
+    },
+    {
+      "Path": "mods/colorwheel_patcher-fabric-1.0.5+mc1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/KPsw5jDu/versions/Wntw0tp4/colorwheel_patcher-fabric-1.0.5%2Bmc1.21.1.jar",
+      "Source": "Modrinth colorwheel-patcher 1.0.5+mc1.21.1 (Wntw0tp4)",
+      "Size": 210719,
+      "Sha256": "90b2ae7943822d6ac6238d095070e315182fbc4e8ee48935b43c8b146c1c153d"
+    },
+    {
+      "Path": "mods/connectiblechains-2.5.7+1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/ykSfIgTw/versions/bix8ndct/connectiblechains-2.5.7%2B1.21.1.jar",
+      "Source": "Modrinth connectiblechains 2.5.7+1.21.1 (bix8ndct)",
+      "Size": 537471,
+      "Sha256": "f2b98b471212fbef4d5ec4b3c26bb5b3c6f0a8d0db21f6993831a45a2f917754"
+    },
+    {
+      "Path": "mods/coolrain-1.4.0-1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/iDyqnQLT/versions/i2dHlstR/coolrain-1.4.0-1.21.1.jar",
+      "Source": "Modrinth coolrain 1.4.0-1.21.1 (i2dHlstR)",
+      "Size": 4134713,
+      "Sha256": "6f33ffa4bda06d7ebbd94917c3989020e73440e71880f179e282bbdcd9d3f21a"
+    },
+    {
+      "Path": "mods/CraftTweaker-fabric-1.21.1-21.0.41.jar",
+      "Url": "https://cdn.modrinth.com/data/Xg35A4rS/versions/zXGtusRk/CraftTweaker-fabric-1.21.1-21.0.41.jar",
+      "Source": "Modrinth crafttweaker 21.0.41 (zXGtusRk)",
+      "Size": 4178600,
+      "Sha256": "170ec51298e73ceab6468d51d228e3ba1916b80bfeb0b7f59eb1bd2c0ac10804"
+    },
+    {
+      "Path": "mods/CraterLib-Fabric-1.21-3.1.4.jar",
+      "Url": "https://cdn.modrinth.com/data/Nn8Wasaq/versions/qqJBS092/CraterLib-Fabric-1.21-3.1.4.jar",
+      "Source": "Modrinth craterlib 1.21-3.1.4 (qqJBS092)",
+      "Size": 1490861,
+      "Sha256": "188429f47d3246432340cb44f8a95a1e6bdd6da94aca3d53d16bebc5ca799c37"
+    },
+    {
+      "Path": "mods/CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/FnfWJFcY/CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar",
+      "Source": "Modrinth creativecore 2.13.60 (FnfWJFcY)",
+      "Size": 1265376,
+      "Sha256": "0d3334a076824179a69cb9583f53313071df97dd1ef936d1e879af40f2f07124"
+    },
+    {
+      "Path": "mods/cropsloverain-3.2.2.jar",
+      "Url": "https://cdn.modrinth.com/data/cRci7UZp/versions/t5qLv2Qf/cropsloverain-3.2.2.jar",
+      "Source": "Modrinth crops-love-rain 3.2.2+1.21.4-fabric (t5qLv2Qf)",
+      "Size": 33805,
+      "Sha256": "0d8bdbca616f8ad65c873a9a7443a6b7712086dace501da4996c4ce50d6c4509"
+    },
+    {
+      "Path": "mods/cwb-5.0.1+1.21.0.fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/eZk0ksnn/cwb-5.0.1%2B1.21.0.fabric.jar",
+      "Source": "Modrinth cubes-without-borders 5.0.1+1.21.0.fabric (eZk0ksnn)",
+      "Size": 88303,
+      "Sha256": "256333e872aea66a5cbc1f58b74b6b71d5c4e04ab58ed9d9e94ce5e9aa7d84c9"
+    },
+    {
+      "Path": "mods/darkpaintings-fabric-1.21.1-21.1.7.jar",
+      "Url": "https://cdn.modrinth.com/data/lFGQ4Hnk/versions/aK5k1KU0/darkpaintings-fabric-1.21.1-21.1.7.jar",
+      "Source": "Modrinth dark-paintings 21.1.7 (aK5k1KU0)",
+      "Size": 72749,
+      "Sha256": "9ead3e4b3f4f7f2396e6e324f12caa7e380698367d99e3b298248621afcbb495"
+    },
+    {
+      "Path": "mods/darksmelting-fabric-1.21-1.1.5.jar",
+      "Url": "https://cdn.modrinth.com/data/Cs83btto/versions/W6HjVYUv/darksmelting-fabric-1.21-1.1.5.jar",
+      "Source": "Modrinth darksmelting 1.1.5 (W6HjVYUv)",
+      "Size": 21696,
+      "Sha256": "0c1815341963fcf32a9368942be5a9d642b5b63b61c8ffd089f6ea7a821b72ea"
+    },
+    {
+      "Path": "mods/Decorative Lamps-1.21.1-1.7.4.jar",
+      "Url": "https://cdn.modrinth.com/data/B4n7BWWA/versions/xu2VmN8n/Decorative%20Lamps-1.21.1-1.7.4.jar",
+      "Source": "Modrinth decorative-lamps 1.7.4 (xu2VmN8n)",
+      "Size": 1223330,
+      "Sha256": "579b5ec287f486e3dc175c19302a5c96ec36b6f44df602b39531105258c7742f"
+    },
+    {
+      "Path": "mods/DetailArmorBar-2.6.3+1.21.1-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/hAt6ty93/versions/VskXKXjg/DetailArmorBar-2.6.3%2B1.21.1-fabric.jar",
+      "Source": "Modrinth detail-armor-bar 2.6.3+1.21.1-fabric (VskXKXjg)",
+      "Size": 52795,
+      "Sha256": "33cb1ccfd74a4261296f1d260657bb6aa80c4779fbb5ad767d43fa0ba14bdc73"
+    },
+    {
+      "Path": "mods/DiagonalWalls-v21.1.2-1.21.1-Fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/FQgc8dib/versions/CeH1sDcA/DiagonalWalls-v21.1.2-1.21.1-Fabric.jar",
+      "Source": "Modrinth diagonal-walls v21.1.2-1.21.1-Fabric (CeH1sDcA)",
+      "Size": 161428,
+      "Sha256": "c71379cc4b241c09b698a3a3366ebcdeca06f45cfe106cdd3898e3dab06dee9f"
+    },
+    {
+      "Path": "mods/DiagonalWindows-v21.1.1-1.21.1-Fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/oOi0CKes/versions/8Kb6Dcsd/DiagonalWindows-v21.1.1-1.21.1-Fabric.jar",
+      "Source": "Modrinth diagonal-windows v21.1.1-1.21.1-Fabric (8Kb6Dcsd)",
+      "Size": 165740,
+      "Sha256": "aadcb22b899035e7b1896b53740a1908cf9ceeef28f0cd16516e6c0e3e239aa1"
+    },
+    {
+      "Path": "mods/doubledoors-1.21.1-7.7.jar",
+      "Url": "https://cdn.modrinth.com/data/JrvR9OHr/versions/zMMiVrC3/doubledoors-1.21.1-7.7.jar",
+      "Source": "Modrinth double-doors 1.21.1-7.7-fabric+forge+neo (zMMiVrC3)",
+      "Size": 67856,
+      "Sha256": "89e914e55e5505bf523697228a7c6b776a88e64eedc6fe327d2d8e43855347d4"
+    },
+    {
+      "Path": "mods/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/IzxVm7Sl/drippyloadingscreen_fabric_3.2.1_MC_1.21.1.jar",
+      "Source": "Modrinth drippy-loading-screen 3.2.1-1.21.1-fabric (IzxVm7Sl)",
+      "Size": 402636,
+      "Sha256": "29f6c59aff83529bd0b598cca8e60aa00a7182b3484c6f1fb789a1b1e47a03b7"
+    },
+    {
+      "Path": "mods/EasyMagic-v21.1.4-1.21.1-Fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/LLLfoeWJ/EasyMagic-v21.1.4-1.21.1-Fabric.jar",
+      "Source": "Modrinth easy-magic v21.1.4-1.21.1-Fabric (LLLfoeWJ)",
+      "Size": 140897,
+      "Sha256": "14b4837b5ec8cff7e7fdaa8f141498bfae7224a251c987fab77cee7ec55da157"
+    },
+    {
+      "Path": "mods/enhancedblockentities-0.10.2+1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/OVuFYfre/versions/HBZAPs3u/enhancedblockentities-0.10.2%2B1.21.jar",
+      "Source": "Modrinth ebe 0.10.2+1.21 (HBZAPs3u)",
+      "Size": 201157,
+      "Sha256": "61396ddd5990ae8177165492067c4b02e2ebacbd7be3e97eb37a46aae13c9679"
+    },
+    {
+      "Path": "mods/echoes_of_the_end__structures NeoForge Fabric 1.21.1 -12.00.13.jar",
+      "Url": "https://cdn.modrinth.com/data/eVpstLY3/versions/latIOBBs/echoes_of_the_end__structures%20NeoForge%20Fabric%201.21.1%20-12.00.13.jar",
+      "Source": "Modrinth echoes-of-the-end-structures 12.00.13 (latIOBBs)",
+      "Size": 269189,
+      "Sha256": "0e6d4f01c732f3ddf05b16036de92f261756b03b2f9ac5f3596ea40ac5e26fe8"
+    },
+    {
+      "Path": "mods/elytraslot-fabric-9.0.1+1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/mSQF1NpT/versions/jxx2pc4h/elytraslot-fabric-9.0.1%2B1.21.1.jar",
+      "Source": "Modrinth elytra-slot 9.0.1+1.21.1 (jxx2pc4h)",
+      "Size": 63519,
+      "Sha256": "4977286cca3effb10309aa03f246fdb6dbc15a05333ef3a4856c8d26585020a4"
+    },
+    {
+      "Path": "mods/enchanter_fix-1.8+mc1.20-1.21.11.jar",
+      "Url": "https://cdn.modrinth.com/data/vNE5j3Te/versions/q98qlPBf/enchanter_fix-1.8%2Bmc1.20-1.21.11.jar",
+      "Source": "Modrinth enchanter-fix 1.8 (q98qlPBf)",
+      "Size": 28514,
+      "Sha256": "fbf5eed72b801c2f859c918c76cd62be4650b22e3ee11d5e6e7f9829f2938cff"
+    },
+    {
+      "Path": "mods/enchdesc-fabric-1.21.1-21.1.11.jar",
+      "Url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/NBccO5gj/enchdesc-fabric-1.21.1-21.1.11.jar",
+      "Source": "Modrinth enchantment-descriptions 21.1.11 (NBccO5gj)",
+      "Size": 84229,
+      "Sha256": "fbcfb017a4c533f7e5b47a20f44d3ce50e381e5316d82a9afe733d77501b73a8"
+    },
+    {
+      "Path": "mods/endercon-3.3.jar",
+      "Url": "https://cdn.modrinth.com/data/wr1BCv8H/versions/hgpgghuF/endercon-3.3.jar",
+      "Source": "Modrinth endercon 3.3+mod (hgpgghuF)",
+      "Size": 725042,
+      "Sha256": "73eba714d610c207d3326ae14213546accd1a96bb38aaf8fbf66fcdf17e622d9"
+    },
+    {
+      "Path": "mods/ExplorersCompass-1.21.1-2.6.0-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/RV1qfVQ8/versions/qSRKiE4D/ExplorersCompass-1.21.1-2.6.0-fabric.jar",
+      "Source": "Modrinth explorers-compass 1.21.1-2.6.0-fabric (qSRKiE4D)",
+      "Size": 177481,
+      "Sha256": "f6327bb26c3ea5981792f1a5a7ada4fcd78b0e4fe3a563612122d37a68d46c4b"
+    },
+    {
+      "Path": "mods/ExtremeSoundMuffler-4.07_Fabric-1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/5IIKsxiL/versions/4Nh1mduG/ExtremeSoundMuffler-4.07_Fabric-1.21.1.jar",
+      "Source": "Modrinth extreme_sound_muffler 4.07-1.21.1 (4Nh1mduG)",
+      "Size": 428608,
+      "Sha256": "afcbea5c3f2db50df7063d810974d641e45a78b9d0e30a9b8a1e185e9aaae6fb"
+    },
+    {
+      "Path": "mods/fadeless-2.0.1.jar",
+      "Url": "https://cdn.modrinth.com/data/ncKjyGm3/versions/fOYd9ihS/fadeless-2.0.1.jar",
+      "Source": "Modrinth fadeless 2.0.1 (fOYd9ihS)",
+      "Size": 65412,
+      "Sha256": "9ba411f30985344a3d9568304884e29c2600be9d5f354fb42be6e8a9981fe696"
+    },
+    {
+      "Path": "mods/fairylights-fabric-1.21.1-1.2.3.jar",
+      "Url": "https://cdn.modrinth.com/data/OuLVx5LM/versions/CPuGqDH7/fairylights-fabric-1.21.1-1.2.3.jar",
+      "Source": "Modrinth fairy-lights-fabric 1.2.3+1.21.1_fabric (CPuGqDH7)",
+      "Size": 775778,
+      "Sha256": "931231ad51fdeef5d6b0f479540a937af3a0116c1eea9550476b24d928b90492"
+    },
+    {
+      "Path": "mods/FauxCustomEntityData-fabric-1.21.1-13.0.1.jar",
+      "Url": "https://cdn.modrinth.com/data/E7ZFR7qk/versions/XvAeY9KZ/FauxCustomEntityData-fabric-1.21.1-13.0.1.jar",
+      "Source": "Modrinth faux-custom-entity-data 13.0.1 (XvAeY9KZ)",
+      "Size": 15966,
+      "Sha256": "788bc26585ab393c5b956e7a163d73643fa80c8b89b29bb266e8537b23b163ee"
+    },
+    {
+      "Path": "mods/flower-tweaks-3.jar",
+      "Url": "https://cdn.modrinth.com/data/JSMwcdt3/versions/blLojqgy/flower-tweaks-3.jar",
+      "Source": "Modrinth flower-tweaks 3+mod (blLojqgy)",
+      "Size": 44635,
+      "Sha256": "df992eccde1aae7113700556781d2275c5105bf3b8e2411c9dad79d0b8d4db75"
+    },
+    {
+      "Path": "mods/forcecloseloadingscreen-2.2.3.jar",
+      "Url": "https://cdn.modrinth.com/data/blWBX5n1/versions/G95MOUIu/forcecloseloadingscreen-2.2.3.jar",
+      "Source": "Modrinth forcecloseworldloadingscreen 2.2.3 (G95MOUIu)",
+      "Size": 115043,
+      "Sha256": "32e00702f5f08622a1e6d02686c60ebddf1e4381b71087887a7a3a201f4138bd"
+    },
+    {
+      "Path": "mods/froglightsreimagined-fabric-1.1+mc1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/t9byj1DE/versions/hXUwd57c/froglightsreimagined-fabric-1.1%2Bmc1.21.1.jar",
+      "Source": "Modrinth froglightsreimagined 1.1+fabric-1.21.1 (hXUwd57c)",
+      "Size": 947525,
+      "Sha256": "6210672bcdd93824d8b175f858796cb8acd5f7ccc8a98811a8a761b9370ea47d"
+    },
+    {
+      "Path": "mods/grassseeds-1.21.1-3.6.jar",
+      "Url": "https://cdn.modrinth.com/data/Y6d4uRJn/versions/r0jXw8bf/grassseeds-1.21.1-3.6.jar",
+      "Source": "Modrinth grass-seeds 1.21.1-3.6-fabric+forge+neo (r0jXw8bf)",
+      "Size": 38610,
+      "Sha256": "3b3e34413d75b34f67fc7b43931f7690b33622dc4558e095b3c0e45dfc4fb0dc"
+    },
+    {
+      "Path": "mods/grind-enchantments-4.0.0+1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/WC4UgDcZ/versions/fQ1HXxD4/grind-enchantments-4.0.0%2B1.21.1.jar",
+      "Source": "Modrinth grind-enchantments 4.0.0+1.21.1 (fQ1HXxD4)",
+      "Size": 218611,
+      "Sha256": "61dc4e270113e4cc20af3a23ee8b8d2fe7ae8c71fcc3f2ff975f536574365c31"
+    },
+    {
+      "Path": "mods/Incendium_1.21.x_v5.4.4.jar",
+      "Url": "https://cdn.modrinth.com/data/ZVzW5oNS/versions/7mVvV9Th/Incendium_1.21.x_v5.4.4.jar",
+      "Source": "Modrinth incendium-legacy 5.4.4 (7mVvV9Th)",
+      "Size": 4267528,
+      "Sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
+    },
+    {
+      "Path": "mods/inventorytotem-1.21.1-3.7.jar",
+      "Url": "https://cdn.modrinth.com/data/yQj7xqEM/versions/73TDIZ5U/inventorytotem-1.21.1-3.7.jar",
+      "Source": "Modrinth inventory-totem 1.21.1-3.7-fabric+forge+neo (73TDIZ5U)",
+      "Size": 35400,
+      "Sha256": "1b15c7c06ab5a593afd043899293b7c656016522e923e637890da3d94aa1b313"
+    },
+    {
+      "Path": "mods/inventoryhud.fabric.1.21.1-3.4.26.jar",
+      "Url": "https://cdn.modrinth.com/data/Kp2uclYl/versions/kHMlc7iV/inventoryhud.fabric.1.21.1-3.4.26.jar",
+      "Source": "Modrinth inventoryhudplus 3.4.26 (kHMlc7iV)",
+      "Size": 238511,
+      "Sha256": "b00d133f219171ffbe68f3c9aeba278c557da5d92442e7d72f5eb75ead119f0b"
+    },
+    {
+      "Path": "mods/Item_Obliterator-Fabric_Quilt-MC_1.21-3.1.1.jar",
+      "Url": "https://cdn.modrinth.com/data/3ESR84kR/versions/OqMP9ZL0/Item_Obliterator-Fabric_Quilt-MC_1.21-3.1.1.jar",
+      "Source": "Modrinth item-obliterator 3.1.1 (OqMP9ZL0)",
+      "Size": 29943,
+      "Sha256": "5cdeb21113f8055c9d3f47daf579b0672145f628a04c1c719aa77c703dbbf16c"
+    },
+    {
+      "Path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+      "Url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar",
+      "Source": "Modrinth jade 15.10.6+fabric (adpNvTZS)",
+      "Size": 740746,
+      "Sha256": "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a"
+    },
+    {
+      "Path": "mods/JadeAddons-1.21.1-Fabric-6.0.3.jar",
+      "Url": "https://cdn.modrinth.com/data/fThnVRli/versions/xtWiiv5X/JadeAddons-1.21.1-Fabric-6.0.3.jar",
+      "Source": "Modrinth jade-addons-fabric 6.0.3+fabric (xtWiiv5X)",
+      "Size": 39917,
+      "Sha256": "a0657caaea70de48a70fc29394b64cddc5b93bd0517a52691ac5907a632eba1f"
+    },
+    {
+      "Path": "mods/jamlib-fabric-1.3.6+1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/IYY9Siz8/versions/wWGzYPkM/jamlib-fabric-1.3.6%2B1.21.1.jar",
+      "Source": "Modrinth jamlib 1.3.6+1.21.1 (wWGzYPkM)",
+      "Size": 187766,
+      "Sha256": "84c3a6813d6fdb0446092a477a0bfde0238ab9a49efc1ab110ae4871cc3e20da"
+    },
+    {
+      "Path": "mods/jumpoverfences-fabric-1.21.1-1.6.1.jar",
+      "Url": "https://cdn.modrinth.com/data/4HeIHvIP/versions/dp0CUIrm/jumpoverfences-fabric-1.21.1-1.6.1.jar",
+      "Source": "Modrinth jump-over-fences 1.6.1 (dp0CUIrm)",
+      "Size": 28881,
+      "Sha256": "11d8b20cf8168217424700c72ee1ead325d6d6213f0105296bcbbf1ff36525ad"
+    },
+    {
+      "Path": "mods/just-hammers-fabric-21.1.4.jar",
+      "Url": "https://cdn.modrinth.com/data/edU0NbZZ/versions/EGzHAWo0/just-hammers-fabric-21.1.4.jar",
+      "Source": "Modrinth just-hammers 21.1.4 (EGzHAWo0)",
+      "Size": 108688,
+      "Sha256": "5418fc6d0f8bc780c6c80a3353e5e90cad38750188d258e4f68bc21922b2c604"
+    },
+    {
+      "Path": "mods/keybind_fix-1.0.2.jar",
+      "Url": "https://cdn.modrinth.com/data/U1hgptta/versions/jDPZLqkE/keybind_fix-1.0.2.jar",
+      "Source": "Modrinth keybind-fix-updated 1.0.2 (jDPZLqkE)",
+      "Size": 16082,
+      "Sha256": "b7041744c85b8db9b27ebdc807a72b3e657a8efef99aec1c388ae26d9dd8d9ce"
+    },
+    {
+      "Path": "mods/labels-fabric-1.21-2.1.1.jar",
+      "Url": "https://cdn.modrinth.com/data/x6r7yhfi/versions/tC9gIYAm/labels-fabric-1.21-2.1.1.jar",
+      "Source": "Modrinth labels 1.21-2.1.1 (tC9gIYAm)",
+      "Size": 109584,
+      "Sha256": "0b96e466e703a23b9c36c6e6ec35b3acbed0796271b3fc16a9887c472c365ab0"
+    },
+    {
+      "Path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "Source": "Modrinth lambdynamiclights 4.8.12+1.21.1 (bOIG2u1l)",
+      "Size": 2023379,
+      "Sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf"
+    },
+    {
+      "Path": "mods/letmedespawn-fabric-1.21.1-1.26.11.1.jar",
+      "Url": "https://cdn.modrinth.com/data/vE2FN5qn/versions/IlKsCbXp/letmedespawn-fabric-1.21.1-1.26.11.1.jar",
+      "Source": "Modrinth lmd 1.26.11.1 (IlKsCbXp)",
+      "Size": 29385,
+      "Sha256": "2bf2cfbd8fdf4f9ba61caa66948478864221fc34df62b0bcb0d983d9e5900a1a"
+    },
+    {
+      "Path": "mods/lmft-1.1.1+1.21.9-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/67kVxsaO/versions/mn7K4mkS/lmft-1.1.1%2B1.21.9-fabric.jar",
+      "Source": "Modrinth lmft 1.1.1+1.21.9 (mn7K4mkS)",
+      "Size": 78180,
+      "Sha256": "25ebdec14e3dc557866100c19169b0e2fb54cf7ef25d78f90aca4631ee2e5a0d"
+    },
+    {
+      "Path": "mods/logbegone-fabric-1.21.1-1.0.3.jar",
+      "Url": "https://cdn.modrinth.com/data/9ON3zv6e/versions/otWPOwjw/logbegone-fabric-1.21.1-1.0.3.jar",
+      "Source": "Modrinth log-begone 1.0.3 (otWPOwjw)",
+      "Size": 73593,
+      "Sha256": "7241bf846a7baa3a007fbad696e27869d4d38975fe6c698315c1e44753f2982c"
+    },
+    {
+      "Path": "mods/logcleaner-1.0.0.jar",
+      "Url": "https://cdn.modrinth.com/data/hwRo6mwQ/versions/wrFyE1h4/logcleaner-1.0.0.jar",
+      "Source": "Modrinth log-cleaner 1.0.0 (wrFyE1h4)",
+      "Size": 5008,
+      "Sha256": "ddd524aa21ed0053f149f45b8cc6212c1be718c65aef96db88a4f0354c61e798"
+    },
+    {
+      "Path": "mods/mcw-paths-1.1.2-mc1.21.1fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/VRLhWB91/versions/eINOtRRK/mcw-paths-1.1.2-mc1.21.1fabric.jar",
+      "Source": "Modrinth macaws-paths-and-pavings 1.1.2 (eINOtRRK)",
+      "Size": 767800,
+      "Sha256": "f382b057bc62d5ef324021cbcd372f47ee068aa4930e0e14da6863df33081455"
+    },
+    {
+      "Path": "mods/MixinConflictHelper-1.2.0.jar",
+      "Url": "https://cdn.modrinth.com/data/MR1VIQJJ/versions/8dRAFcey/MixinConflictHelper-1.2.0.jar",
+      "Source": "Modrinth mixin-conflict-helper 1.2.0 (8dRAFcey)",
+      "Size": 171690,
+      "Sha256": "4d6337d2220d6c26581352f25a2b4eebc0717bd3731fbcd1865e2277dee604ba"
+    },
+    {
+      "Path": "mods/mixintrace-1.1.1+1.17.jar",
+      "Url": "https://cdn.modrinth.com/data/sGmHWmeL/versions/1.1.1%2B1.17/mixintrace-1.1.1%2B1.17.jar",
+      "Source": "Modrinth mixintrace 1.1.1+1.17 (LGYOH4RN)",
+      "Size": 36039,
+      "Sha256": "26ca21a27706cfa4561868f31c4fd07c542e8cc759419f5884ddff1f3a126a99"
+    },
+    {
+      "Path": "mods/mob_explosion_griefing-1.3.0+1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/l9H9JPmo/versions/4yHvZoHr/mob_explosion_griefing-1.3.0%2B1.21.jar",
+      "Source": "Modrinth mobexplosiongriefinggamerule 1.3.0+1.21-1.21.2 (4yHvZoHr)",
+      "Size": 66368,
+      "Sha256": "8af7115c3da2fccb6a8b53a16fbfbb3e1111d5e762767aa6d60516fb862dc9ad"
+    },
+    {
+      "Path": "mods/modder_name_lib-1.21.1-fabric-2026.08.31.jar",
+      "Url": "https://cdn.modrinth.com/data/zSoTsKbP/versions/rfT2fhYg/modder_name_lib-1.21.1-fabric-2026.08.31.jar",
+      "Source": "Modrinth modder-name-lib 2026.08.31-fabric-1.21.1 (rfT2fhYg)",
+      "Size": 205413,
+      "Sha256": "b3e95e4d0e5271a1ded142ff4e26843ae4dbc04bc2a96c33065b05535b6935b6"
+    },
+    {
+      "Path": "mods/modernworldcreation_fabric_2.0.1_MC_1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/xHskr2cS/versions/XUyA6Cl7/modernworldcreation_fabric_2.0.1_MC_1.21.1.jar",
+      "Source": "Modrinth modern-world-creation 2.0.1-1.21.1-fabric (XUyA6Cl7)",
+      "Size": 679334,
+      "Sha256": "4f6d37d10f4ebe091e4dd236c3c4021910418bab55197b66d96091990afdc2f4"
+    },
+    {
+      "Path": "mods/moonlight-1.21.1-3.8.5-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/twkfQtEc/versions/sRgXOELO/moonlight-1.21.1-3.8.5-fabric.jar",
+      "Source": "Modrinth moonlight 1.21.1-3.8.5 (sRgXOELO)",
+      "Size": 2365189,
+      "Sha256": "d0884d8c5b565e7341706da57ba142b0801ae88b7601d3731d99b269a5492728"
+    },
+    {
+      "Path": "mods/morechathistory-1.3.1.jar",
+      "Url": "https://cdn.modrinth.com/data/8qkXwOnk/versions/3siYJiWG/morechathistory-1.3.1.jar",
+      "Source": "Modrinth morechathistory 1.3.1 (3siYJiWG)",
+      "Size": 3573,
+      "Sha256": "f6032e46826b63e18c8848a3053e32652fc5298892a216a53dce66598925fc6c"
+    },
+    {
+      "Path": "mods/NaturesCompass-1.21.1-2.6.0-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/dtrDpgsF/NaturesCompass-1.21.1-2.6.0-fabric.jar",
+      "Source": "Modrinth natures-compass 1.21.1-2.6.0-fabric (dtrDpgsF)",
+      "Size": 233392,
+      "Sha256": "ca49039369a0d8a9b8ab0a9e03e838c8ac1a5c7724756ec42762c54e80ed87a3"
+    },
+    {
+      "Path": "mods/Necronomicon-Fabric-1.6.0+1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/P1Kv5EAO/versions/O6odCETu/Necronomicon-Fabric-1.6.0%2B1.21.jar",
+      "Source": "Modrinth necronomicon 1.6.0+1.21 (O6odCETu)",
+      "Size": 37055,
+      "Sha256": "ca1c56e86cb1d7e0aa47e6841edcbef665aaec895e366c1fe0a980c4363f29e2"
+    },
+    {
+      "Path": "mods/NoChatReports-FABRIC-1.21.1-v2.9.1.jar",
+      "Url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/D8K0KJXM/NoChatReports-FABRIC-1.21.1-v2.9.1.jar",
+      "Source": "Modrinth no-chat-reports Fabric-1.21.1-v2.9.1 (D8K0KJXM)",
+      "Size": 309410,
+      "Sha256": "413c3952cbbf641b492bb2e47763ed7e48d1d72db0863d9d2274a74ce5269849"
+    },
+    {
+      "Path": "mods/NoChatRestrictions-Fabric-MC1.21.11-v1.1.0.jar",
+      "Url": "https://cdn.modrinth.com/data/z440MEwJ/versions/A0HrukxP/NoChatRestrictions-Fabric-MC1.21.11-v1.1.0.jar",
+      "Source": "Modrinth no-chat-restrictions Fabric-MC1.21.11-v1.1.0 (A0HrukxP)",
+      "Size": 14058,
+      "Sha256": "933394187880ab6449a5e18dece05af85b09348e87029115fc3c831a4a89215d"
+    },
+    {
+      "Path": "mods/no-resource-pack-warnings-1.3.1.jar",
+      "Url": "https://cdn.modrinth.com/data/6xKUDQcB/versions/73nzTFDd/no-resource-pack-warnings-1.3.1.jar",
+      "Source": "Modrinth no-resource-pack-warnings 1.3.1 (73nzTFDd)",
+      "Size": 5002,
+      "Sha256": "c3542072d9f3b52579a8d5b971daee5a489d326018b5af2081479d8e606f68ea"
+    },
+    {
+      "Path": "mods/nerb-fabric-0.6.2.1+1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/bQh7xzFq/versions/ZdaiS3rt/nerb-fabric-0.6.2.1%2B1.21.1.jar",
+      "Source": "Modrinth notenoughrecipebook 0.6.2.1+1.21.1 (ZdaiS3rt)",
+      "Size": 49561,
+      "Sha256": "7dc27ae7563a1006ffa16c81040e68bc64daa9d5059af4ba803f094f647936f5"
+    },
+    {
+      "Path": "mods/nuit-fabric-1.0.0+mc1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/oGyA6yXI/nuit-fabric-1.0.0%2Bmc1.21.1.jar",
+      "Source": "Modrinth nuit mc1.21.1-1.0.0+fabric (oGyA6yXI)",
+      "Size": 757023,
+      "Sha256": "3d0b95208f8f03c4f7a646f39434c76fc18d383676fa81a1e5cac8eeb4df3995"
+    },
+    {
+      "Path": "mods/nuit-interop-fabric-1.0.0+mc1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/HpdHOPOp/versions/U39gRi3A/nuit-interop-fabric-1.0.0%2Bmc1.21.1.jar",
+      "Source": "Modrinth nuit-interop mc1.21.1-1.0.0+fabric (U39gRi3A)",
+      "Size": 764999,
+      "Sha256": "d2fc9a31b379f8c47e3b02decf901fb8ca42dfa633eca2f95fe35dafee3ec919"
+    },
+    {
+      "Path": "mods/OpenLoader-fabric-1.21.1-21.1.5.jar",
+      "Url": "https://cdn.modrinth.com/data/KwWsINvD/versions/dX14HBtM/OpenLoader-fabric-1.21.1-21.1.5.jar",
+      "Source": "Modrinth open-loader 21.1.5 (dX14HBtM)",
+      "Size": 38198,
+      "Sha256": "95b48a53035f1b7193916b8202637a582d6680ebdcdb0ce6a0c6c0427a443483"
+    },
+    {
+      "Path": "mods/open-parties-and-claims-fabric-1.21.1-0.34.1.jar",
+      "Url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/FkGpTyjL/open-parties-and-claims-fabric-1.21.1-0.34.1.jar",
+      "Source": "Modrinth open-parties-and-claims fabric-1.21.1-0.34.1 (FkGpTyjL)",
+      "Size": 2137935,
+      "Sha256": "da313bd3e081081c4fa8b741e2d0ab896f425d4d4a72067dddd9c8c29615618f"
+    },
+    {
+      "Path": "mods/pandalib-fabric-1.21.1-0.6.2.jar",
+      "Url": "https://cdn.modrinth.com/data/mEEGbEIu/versions/DvaAwfil/pandalib-fabric-1.21.1-0.6.2.jar",
+      "Source": "Modrinth pandalib 0.6.2 (DvaAwfil)",
+      "Size": 7931175,
+      "Sha256": "ba6a8d51cfff58091f3d991742fd0888d96726e24ae600c262424c9838f747c0"
+    },
+    {
+      "Path": "mods/fallingtrees-fabric-1.21.1-0.14.0.jar",
+      "Url": "https://cdn.modrinth.com/data/i2kUe4lq/versions/rwIqirU8/fallingtrees-fabric-1.21.1-0.14.0.jar",
+      "Source": "Modrinth pandas-falling-trees 0.14.0 (rwIqirU8)",
+      "Size": 4084650,
+      "Sha256": "ccf1ad61b01329792491c250b3eb093e4e311e33af865d8380136a857a90b29b"
+    },
+    {
+      "Path": "mods/polymorph-fabric-1.1.0+1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/Ng5Y6KVo/polymorph-fabric-1.1.0%2B1.21.1.jar",
+      "Source": "Modrinth polymorph 1.1.0+1.21.1 (Ng5Y6KVo)",
+      "Size": 320928,
+      "Sha256": "bc47b33c864b463167998680c296f513e6d06b42de6db03db0f274ae1f2ee671"
+    },
+    {
+      "Path": "mods/preferred-gamerules-1.1.1+1.19.4.jar",
+      "Url": "https://cdn.modrinth.com/data/kKib77nY/versions/WEWDEB3T/preferred-gamerules-1.1.1%2B1.19.4.jar",
+      "Source": "Modrinth preferred-gamerules 1.1.1+1.19.4 (WEWDEB3T)",
+      "Size": 25955,
+      "Sha256": "0d42aee3846403880ff6e79ea76fb19f767d9d05b0acaae84f8bbd7d2d165e20"
+    },
+    {
+      "Path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/CrvsDgLW/PresenceFootsteps-1.11.2%2B1.21.jar",
+      "Source": "Modrinth presence-footsteps 1.11.2+1.21 (CrvsDgLW)",
+      "Size": 5694024,
+      "Sha256": "0108e0df22f395bed4053b20d05663f98ea89db760c0cf0b7fb2d0edecb5af49"
+    },
+    {
+      "Path": "mods/prickle-fabric-1.21.1-21.1.11.jar",
+      "Url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/Ef7P6Rb7/prickle-fabric-1.21.1-21.1.11.jar",
+      "Source": "Modrinth prickle 21.1.11 (Ef7P6Rb7)",
+      "Size": 87229,
+      "Sha256": "d6d639078aecb72770f287d8253e4634114e2536ac9a2ad6ec5f442eb27dd07f"
+    },
+    {
+      "Path": "mods/puzzle-fabric-2.3.0+1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/3IuO68q1/versions/DuV4z8Sp/puzzle-fabric-2.3.0%2B1.21.1.jar",
+      "Source": "Modrinth puzzle 2.3.0+1.21.1-fabric (DuV4z8Sp)",
+      "Size": 144462,
+      "Sha256": "aa94f2c52d7bc45ed4e3260eaf054b5a014f0942be9c571686a04d823cf6cef6"
+    },
+    {
+      "Path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/QAGBst4M/versions/IV6k1yRp/puzzleslib-v21.1.66-mc1.21.1%2Bfabric.jar",
+      "Source": "Modrinth puzzles-lib 21.1.66 (IV6k1yRp)",
+      "Size": 1507756,
+      "Sha256": "1a2a15f46bff3585ed2be60fb2bf46ff547187d8d5cc6c8f51fa4322802188ab"
+    },
+    {
+      "Path": "mods/rebind_narrator-1.21.1-fabric-2026.08.31.jar",
+      "Url": "https://cdn.modrinth.com/data/qw2Ls89j/versions/4owXoLR7/rebind_narrator-1.21.1-fabric-2026.08.31.jar",
+      "Source": "Modrinth rebind-narrator 2026.08.31-fabric-1.21.1 (4owXoLR7)",
+      "Size": 207546,
+      "Sha256": "fe5e3097605c4eff3d7831ba1c36214f097b9825503d77dfc67254360203b2b2"
+    },
+    {
+      "Path": "mods/resourcefulconfig-fabric-1.21-3.0.11.jar",
+      "Url": "https://cdn.modrinth.com/data/M1953qlQ/versions/dQh99ERC/resourcefulconfig-fabric-1.21-3.0.11.jar",
+      "Source": "Modrinth resourceful-config 3.0.11 (dQh99ERC)",
+      "Size": 345396,
+      "Sha256": "8c2624ddeda09d00c42095a37281dc502c6dcaffae68a3e08c3ea57fef28425e"
+    },
+    {
+      "Path": "mods/ridingmousefix+1.21-1.0.1.jar",
+      "Url": "https://cdn.modrinth.com/data/kwS02byl/versions/eawKqmwN/ridingmousefix%2B1.21-1.0.1.jar",
+      "Source": "Modrinth ridingmousefix 1.0.1 (eawKqmwN)",
+      "Size": 7906,
+      "Sha256": "ac03bde770d2d4b3dddfc6710f343d501cbe46a0fa9ba06514d50dda598354a4"
+    },
+    {
+      "Path": "mods/rightclickharvest-fabric-4.7.2-1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/Cnejf5xM/versions/JqeQCUUW/rightclickharvest-fabric-4.7.2-1.21.1.jar",
+      "Source": "Modrinth rightclickharvest 4.7.2+1.21.1 (JqeQCUUW)",
+      "Size": 287566,
+      "Sha256": "882d6943a72b7e47f6248b7aa5e1ef08d94fcb908b28933ac00752084e013150"
+    },
+    {
+      "Path": "mods/rrls-5.0.11+mc1.21.1-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/x1NNEWwk/rrls-5.0.11%2Bmc1.21.1-fabric.jar",
+      "Source": "Modrinth rrls 5.0.11+mc1.21.1-fabric (x1NNEWwk)",
+      "Size": 172635,
+      "Sha256": "0bdb1b8eca3ead9f76fbf00077aafcbd25125232c2d6def9e7b91999c4b97eb0"
+    },
+    {
+      "Path": "mods/screenshot_viewer-1.3.3-fabric-mc1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/laNoi025/versions/OPtoNGCV/screenshot_viewer-1.3.3-fabric-mc1.21.jar",
+      "Source": "Modrinth screenshot-viewer 1.21-fabric-1 (OPtoNGCV)",
+      "Size": 281554,
+      "Sha256": "f6f966e7b4621e6bb3f873b02a0620fc4634e87c1d87685294b8ec6472c08dce"
+    },
+    {
+      "Path": "mods/screenshottoclipboard-1205~12111-1.1.0.jar",
+      "Url": "https://cdn.modrinth.com/data/razcXGXv/versions/qB10l30S/screenshottoclipboard-1205~12111-1.1.0.jar",
+      "Source": "Modrinth screenshottoclipboard 1205-12111-1.1.0 (qB10l30S)",
+      "Size": 36277,
+      "Sha256": "4e445cbafbed5d326e1933b1556bc956d923dd3bd80ed2337cf5bb47285de064"
+    },
+    {
+      "Path": "mods/securecrops-2.0.1+1.21-1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/G89SpEyJ/versions/a4GFylMy/securecrops-2.0.1%2B1.21-1.21.1.jar",
+      "Source": "Modrinth secure-crops 2.0.1 (a4GFylMy)",
+      "Size": 164856,
+      "Sha256": "ee9edb624791498375a5395085f2de02e548d55116951c6f41fe04673dd3402f"
+    },
+    {
+      "Path": "mods/OctoLib-FABRIC-0.6.3.3+1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/gzGvSo8t/OctoLib-FABRIC-0.6.3.3%2B1.21.jar",
+      "Source": "Modrinth shatterbyte-lib 0.6.3.3+1.21 (gzGvSo8t)",
+      "Size": 545017,
+      "Sha256": "5e2a27c5d0a038096cf2c6a4efaf3e206b45b58701eb7c616663040ab1cfcc43"
+    },
+    {
+      "Path": "mods/show-me-your-skin-1.11.3+1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/bD7YqcA3/versions/qnCeuBkc/show-me-your-skin-1.11.3%2B1.21.jar",
+      "Source": "Modrinth show-me-your-skin 1.11.3+1.21 (qnCeuBkc)",
+      "Size": 290150,
+      "Sha256": "eae03bc5d240c47440c01867fa3b7cd8917f6c264a75b860b6541473e399820b"
+    },
+    {
+      "Path": "mods/Stfu-2.9.1-1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/Rg9WdvvR/versions/TaHYHWoM/Stfu-2.9.1-1.21.1.jar",
+      "Source": "Modrinth shuttfup 2.9.1-1.21.1 (TaHYHWoM)",
+      "Size": 101791,
+      "Sha256": "8c9306429c1a37fd02e4c26692656880891e248e0e7e48ea0cf64720c7e7ffe5"
+    },
+    {
+      "Path": "mods/signcopy-fabric-2.0.2+1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/cK4nxndh/versions/5whuxIAK/signcopy-fabric-2.0.2%2B1.21.jar",
+      "Source": "Modrinth signcopy 2.0.2+1.21 (5whuxIAK)",
+      "Size": 16813,
+      "Sha256": "ea39e4dc1eaa873a49402d4edd0e037c47e6a75aca3eb788a0b023911abf06e2"
+    },
+    {
+      "Path": "mods/SimpleRPC-4.1.4.jar",
+      "Url": "https://cdn.modrinth.com/data/ObXSoyrn/versions/g6OmXHMq/SimpleRPC-4.1.4.jar",
+      "Source": "Modrinth simple-discord-rpc 4.1.4 (g6OmXHMq)",
+      "Size": 716599,
+      "Sha256": "0ea2d26bb7037edeb6199af562c185bd27211ffbea5ee16b5200b50c4d361cf1"
+    },
+    {
+      "Path": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
+      "Url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar",
+      "Source": "Modrinth simple-voice-chat fabric-1.21.1-2.6.22 (VS5X7jZd)",
+      "Size": 5369475,
+      "Sha256": "972a01592f670aa57f2dc2e3587a656b798106037468c61e4bfb49eba7d6ae36"
+    },
+    {
+      "Path": "mods/smarterfarmers-1.21-2.2.4-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/Bh6ZOMvp/versions/bsYbob1i/smarterfarmers-1.21-2.2.4-fabric.jar",
+      "Source": "Modrinth smarter-farmers-farmers-replant 1.21-2.2.4 (bsYbob1i)",
+      "Size": 67288,
+      "Sha256": "029e53bb3c0873722e8d2ae0e396c29106709bb5900258cb8756ab79b26977a5"
+    },
+    {
+      "Path": "mods/smoothscroll-2.2.1-1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/CllP7wW0/versions/1HA8AoCS/smoothscroll-2.2.1-1.21.1.jar",
+      "Source": "Modrinth smooth-scroll 2.2.1 (1HA8AoCS)",
+      "Size": 76919,
+      "Sha256": "17a93c19fca463c0fe9bcc57d682a7f6bf3467ad85f230f86826ad89ecc5724a"
+    },
+    {
+      "Path": "mods/sodium-extra-fabric-0.9.4+mc1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/YEWu6red/sodium-extra-fabric-0.9.4%2Bmc1.21.1.jar",
+      "Source": "Modrinth sodium-extra mc1.21.1-0.9.4+fabric (YEWu6red)",
+      "Size": 472019,
+      "Sha256": "42c36c7cb3084ac8038df5c946f0b4222e7b07499ee947c68c92adf52435936a"
+    },
+    {
+      "Path": "mods/sodium_extras-2.0.3+1.21.1-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/vqqx0QiE/versions/atsieQoq/sodium_extras-2.0.3%2B1.21.1-fabric.jar",
+      "Source": "Modrinth sodium-extras 2.0.3+1.21.1-fabric (atsieQoq)",
+      "Size": 262215,
+      "Sha256": "90ba7bcd18da20bcb2e94ef44f3e7b3a9583f5f4740f039e5154227f8ef6a9ab"
+    },
+    {
+      "Path": "mods/sodium_options_api-2.2.1+1.21.1-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/GpodMEKX/sodium_options_api-2.2.1%2B1.21.1-fabric.jar",
+      "Source": "Modrinth sodium-options-api 2.2.1+1.21.1-fabric (GpodMEKX)",
+      "Size": 405835,
+      "Sha256": "47b6f01e8f537cd1dceea8e7e7593102715c852b892665bf5becb112cef32c56"
+    },
+    {
+      "Path": "mods/sootychimneys-fabric-1.3.5.jar",
+      "Url": "https://cdn.modrinth.com/data/b3w1XM9H/versions/sUuTA9z2/sootychimneys-fabric-1.3.5.jar",
+      "Source": "Modrinth sooty-chimneys 1.3.5 (sUuTA9z2)",
+      "Size": 166938,
+      "Sha256": "eb86189cc0511decc7c53fac51765bdedf5f33c28138f9927bf3107e07d82140"
+    },
+    {
+      "Path": "mods/spark-1.10.109-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/l6YH9Als/versions/cALUj9l1/spark-1.10.109-fabric.jar",
+      "Source": "Modrinth spark 1.10.109-fabric (cALUj9l1)",
+      "Size": 3609981,
+      "Sha256": "fafc121ac53dab1c32e74b7a1cae47d54435ba4cbeeda1180dc96675a7757047"
+    },
+    {
+      "Path": "mods/spuds-shops-1.21.1-1.9.0.jar",
+      "Url": "https://cdn.modrinth.com/data/sHFbDnFN/versions/E9OkDfuk/spuds-shops-1.21.1-1.9.0.jar",
+      "Source": "Modrinth spuds-shops 1.9.0 (E9OkDfuk)",
+      "Size": 1037914,
+      "Sha256": "02af516111fafccea7ff4876e69b8869727ae8443e91becff8155d2bd80fa73f"
+    },
+    {
+      "Path": "mods/stackrefill-1.21.1-6.2.jar",
+      "Url": "https://cdn.modrinth.com/data/mQWkB9ON/versions/x5Nx1d4e/stackrefill-1.21.1-6.2.jar",
+      "Source": "Modrinth stack-refill 1.21.1-6.2-fabric+forge+neo (x5Nx1d4e)",
+      "Size": 66342,
+      "Sha256": "2d4e50e06960417d60397071f14e21ff2a35d56cc1bfcf47aa991237a6ece29f"
+    },
+    {
+      "Path": "mods/starterkit-1.21.1-9.3.jar",
+      "Url": "https://cdn.modrinth.com/data/6L3ydNi8/versions/p8DPvKj0/starterkit-1.21.1-9.3.jar",
+      "Source": "Modrinth starter-kit 1.21.1-9.3-fabric+forge+neo (p8DPvKj0)",
+      "Size": 296511,
+      "Sha256": "94ddd23d2e31ae575398bdceb4704b3f5162f583e0b64d9b732029dedd9bb02d"
+    },
+    {
+      "Path": "mods/StreamsReflowing-1.21.1-fabric-2.17.5.jar",
+      "Url": "https://cdn.modrinth.com/data/oLS8HdJ1/versions/rF5gb89d/StreamsReflowing-1.21.1-fabric-2.17.5.jar",
+      "Source": "Modrinth streams-reflowing 2.17.5 (rF5gb89d)",
+      "Size": 3527322,
+      "Sha256": "b4e0803602371ebad0f4940a835461e81d564bd68a4a2584bbf6180ad0663fc6"
+    },
+    {
+      "Path": "mods/structure_layout_optimizer-fabric-1.0.14.jar",
+      "Url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/2HWVWprC/structure_layout_optimizer-fabric-1.0.14.jar",
+      "Source": "Modrinth structure-layout-optimizer 1.0.14+1.21.1-fabric (2HWVWprC)",
+      "Size": 96447,
+      "Sha256": "4986afaa5ac7b7d017c543a707c3756ef5fafcdbbfeb86ee1ddf4df80e291b6b"
+    },
+    {
+      "Path": "mods/SubtleEffects-fabric-1.21.1-1.15.3.jar",
+      "Url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/MYSPMJrC/SubtleEffects-fabric-1.21.1-1.15.3.jar",
+      "Source": "Modrinth subtle-effects 1.15.3 (MYSPMJrC)",
+      "Size": 3492627,
+      "Sha256": "1d195c091d30184ae5480bab7972712392c577e3e27a039e7c3fde36de4b557b"
+    },
+    {
+      "Path": "mods/swingthrough-1.0.5+1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/JyKlunuD/versions/ELQQ49mK/swingthrough-1.0.5%2B1.21.jar",
+      "Source": "Modrinth swingthrough 1.0.5+1.21 (ELQQ49mK)",
+      "Size": 23523,
+      "Sha256": "0c29ce4166261f3f995a3a9c47753050983662a4086846ed524a1fe2ecd13353"
+    },
+    {
+      "Path": "mods/tia-fabric-1.21-1.2.1.jar",
+      "Url": "https://cdn.modrinth.com/data/wMkevcSR/versions/3KyrwMAv/tia-fabric-1.21-1.2.1.jar",
+      "Source": "Modrinth tiny-item-animations 1.2.1 (3KyrwMAv)",
+      "Size": 20445,
+      "Sha256": "a8c43d18f5d7e191b31a2c49b36e72654076619585ec80fbaee7cc6be27c93ca"
+    },
+    {
+      "Path": "mods/tokimistoolshed-fabric-1.9.3+mc1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/2HaoWnJc/versions/D01PCbVz/tokimistoolshed-fabric-1.9.3%2Bmc1.21.jar",
+      "Source": "Modrinth tokimistoolshed 1.9.3+fabric-1.21 (D01PCbVz)",
+      "Size": 730926,
+      "Sha256": "7fec665f19261e5253635834f25b89e13771f4f8d1a3c23aac157e9655238b59"
+    },
+    {
+      "Path": "mods/too-cheap-1.4.1+mc1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/yxIf0Dct/versions/B9F9mipV/too-cheap-1.4.1%2Bmc1.21.jar",
+      "Source": "Modrinth too-cheap 1.4.1+mc1.21 (B9F9mipV)",
+      "Size": 20166,
+      "Sha256": "84d20b002dbfd14ebcc3a4f1e1fecfd87788455d2a3528d5237b125acaa65c67"
+    },
+    {
+      "Path": "mods/tooltipoverhaul-fabric-1.21.1-2.3.0.jar",
+      "Url": "https://cdn.modrinth.com/data/vRFcG5n6/versions/ve7A7dVy/tooltipoverhaul-fabric-1.21.1-2.3.0.jar",
+      "Source": "Modrinth tooltip-overhaul 2.3.0 (ve7A7dVy)",
+      "Size": 1250390,
+      "Sha256": "6be7ff8017beb067b704a7e7aa94decfb810fc2303a666308679800b7fd8f733"
+    },
+    {
+      "Path": "mods/trade-cycling-fabric-1.21.1-1.0.23.jar",
+      "Url": "https://cdn.modrinth.com/data/qpPoAL6m/versions/MLsKtoqa/trade-cycling-fabric-1.21.1-1.0.23.jar",
+      "Source": "Modrinth trade-cycling fabric-1.21.1-1.0.23 (MLsKtoqa)",
+      "Size": 521029,
+      "Sha256": "a940e4cf69b1a0a4ddca3ee980da59c0e2100617317c18e232fcb27bf048da34"
+    },
+    {
+      "Path": "mods/trashslot-fabric-1.21.1-21.1.11.jar",
+      "Url": "https://cdn.modrinth.com/data/vRYk0bv7/versions/apJG54CW/trashslot-fabric-1.21.1-21.1.11.jar",
+      "Source": "Modrinth trashslot 21.1.11+fabric-1.21.1 (apJG54CW)",
+      "Size": 78842,
+      "Sha256": "28b1ed22a2968e9d1b2760ef8dfeb2a95ab89036d13968182f4d8c326e3763fd"
+    },
+    {
+      "Path": "mods/TravelersTitles-1.21.1-Fabric-5.1.3.jar",
+      "Url": "https://cdn.modrinth.com/data/JtifUr64/versions/S27dNesu/TravelersTitles-1.21.1-Fabric-5.1.3.jar",
+      "Source": "Modrinth travelers-titles 1.21.1-Fabric-5.1.3 (S27dNesu)",
+      "Size": 349651,
+      "Sha256": "d89c1c377c0d33d8073696073b1af3e9472f418c2d700f607ce7b632939618b7"
+    },
+    {
+      "Path": "mods/txnilib-2.1.0+1.21.1-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/cZQTMqkB/txnilib-2.1.0%2B1.21.1-fabric.jar",
+      "Source": "Modrinth txnilib 2.1.0+1.21.1-fabric (cZQTMqkB)",
+      "Size": 719344,
+      "Sha256": "73ae03abe12fa6a27343e1001ef49c9de85d5106bd53dcf3c76d9cfafb929d7e"
+    },
+    {
+      "Path": "mods/UniversalBoneMeal-v21.1.0-1.21.1-Fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/66VIiT1y/versions/WdnxEvD1/UniversalBoneMeal-v21.1.0-1.21.1-Fabric.jar",
+      "Source": "Modrinth universal-bone-meal v21.1.0-1.21.1-Fabric (WdnxEvD1)",
+      "Size": 87194,
+      "Sha256": "ed788264de40cf47d49ff67388432d2a532d78c19b7364a78a18023906b2abe2"
+    },
+    {
+      "Path": "mods/sawmill-1.21-1.9.3-fabric.jar",
+      "Url": "https://cdn.modrinth.com/data/WRaRZdTd/versions/royX0w78/sawmill-1.21-1.9.3-fabric.jar",
+      "Source": "Modrinth universal-sawmill 1.21-1.9.3 (royX0w78)",
+      "Size": 534293,
+      "Sha256": "f16d2b3ad8910cd20f7688a3a35dbfa83af8b790aa0a56dbc157f27c210bb4b8"
+    },
+    {
+      "Path": "mods/visuality-0.7.7+1.21.jar",
+      "Url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/dhKbgdIb/visuality-0.7.7%2B1.21.jar",
+      "Source": "Modrinth visuality 0.7.7+1.21 (dhKbgdIb)",
+      "Size": 79452,
+      "Sha256": "c10fe78103b659259161330be2f6f2123dedf5f2f00cd243225a88d5ffa8c372"
+    },
+    {
+      "Path": "mods/welcomescreen-fabric-1.0.0-1.21.1.jar",
+      "Url": "https://cdn.modrinth.com/data/EzQkPElf/versions/kcaoltFt/welcomescreen-fabric-1.0.0-1.21.1.jar",
+      "Source": "Modrinth welcome-screen 1.0.0 (kcaoltFt)",
+      "Size": 15883,
+      "Sha256": "b2a74e26cd328455836409b8ad4fae81a1a50b6ebe1f66475a3889db80cd14f6"
+    },
+    {
+      "Path": "mods/yosbr-0.1.2.jar",
+      "Url": "https://cdn.modrinth.com/data/WwbubTsV/versions/KMOzdYko/yosbr-0.1.2.jar",
+      "Source": "Modrinth yosbr 0.1.2 (KMOzdYko)",
+      "Size": 17373,
+      "Sha256": "db4c744fd71f5617639cb0fdff72378b08d2852004f4045c62090de1bf53afcb"
+    },
+    {
+      "Path": "mods/YungsApi-1.21.1-Fabric-5.1.9.jar",
+      "Url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/9rzwORd6/YungsApi-1.21.1-Fabric-5.1.9.jar",
+      "Source": "Modrinth yungs-api 1.21.1-Fabric-5.1.9 (9rzwORd6)",
+      "Size": 1284146,
+      "Sha256": "cd935a9ba45a51bba370fdf77f83db7450cdc533664a4f3d24f2c56f7460f5f3"
+    },
+    {
+      "Path": "mods/YungsBridges-1.21.1-Fabric-5.1.1.jar",
+      "Url": "https://cdn.modrinth.com/data/Ht4BfYp6/versions/8h9N9fvs/YungsBridges-1.21.1-Fabric-5.1.1.jar",
+      "Source": "Modrinth yungs-bridges 1.21.1-Fabric-5.1.1 (8h9N9fvs)",
+      "Size": 261209,
+      "Sha256": "37cc120aceb6263afbcedaeee1c9fe9770c7d5dabd938d00293017e781051b45"
+    },
+    {
+      "Path": "mods/YungsExtras-1.21.1-Fabric-5.1.1.jar",
+      "Url": "https://cdn.modrinth.com/data/ZYgyPyfq/versions/aVsikHca/YungsExtras-1.21.1-Fabric-5.1.1.jar",
+      "Source": "Modrinth yungs-extras 1.21.1-Fabric-5.1.1 (aVsikHca)",
+      "Size": 325985,
+      "Sha256": "120023cc97cb5eb86972a7783250cbb35505d42d5d6b31da70906c85c0ffb7f5"
     }
   ],
   "Korean": {
