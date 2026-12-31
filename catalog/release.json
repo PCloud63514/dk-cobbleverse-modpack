@@ -1138,5 +1138,17 @@
       "Sha256": "2fa279ca4e1e71914e11a2a588a6677ccac6d0486fc9fb30adedf4463d18785a"
     },
     "DisabledMods": []
-  }
+  },
+  "AdditionalFiles": [
+    {
+      "Path": "resourcepacks/DK-ko-extra.zip",
+      "Url": "https://raw.githubusercontent.com/PCloud63514/dk-cobbleverse-modpack/fb1732314b3ebca7abae3b8a3bec4c01ecdb345d/resources/dk-ko-extra-1.zip",
+      "Source": "DK 추가 한국어 번역 1 (한글패치에 없는 모드 글 8,294줄)",
+      "Size": 206281,
+      "Sha256": "5bf563694fd305fd3406bfd6dd6427a318ac0b7e89bf3bff9dbfc6c8557b613d"
+    }
+  ],
+  "ResourcePacks": [
+    "file/DK-ko-extra.zip"
+  ]
 }
