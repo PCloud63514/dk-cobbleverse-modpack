@@ -1,1 +1,14 @@
-{"Patches":[]}
+{
+  "Patches": [
+    {
+      "Path": "config/rrls.toml",
+      "Mode": "toml",
+      "Content": "hideOverlays = \"RELOADING\"\n"
+    },
+    {
+      "Path": "config/streamsreflowing.properties",
+      "Mode": "properties",
+      "Content": "vanillaWaterFlow=false\nplayerPush=0.0\nboatPush=0.0\n"
+    }
+  ]
+}
